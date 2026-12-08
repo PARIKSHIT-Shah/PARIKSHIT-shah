@@ -1,21 +1,33 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Parikshit%20Shah&fontSize=46&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Student%20%7C%20Full%20Stack%20Developer%20%7C%20Problem%20Solver&descAlignY=55&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f0ff,50:6366f1,100:a855f7&height=260&section=header&text=PARIKSHIT%20SHAH&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9A%A1%20AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Problem%20Solver%20%E2%9A%A1&descAlignY=60&descSize=17" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6EE7B7&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Parikshit+Shah+%F0%9F%91%8B;B.Tech+CSE+(AI%2FML)+%40+Techno+India+University;Aspiring+Full+Stack+Developer+%F0%9F%9A%80;Building+solutions+for+real-world+problems+%F0%9F%92%A1;Ask+me+about+MERN+%2C+AI%2FML+%2C+or+DSA+%F0%9F%A7%A0" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F0FF&center=true&vCenter=true&width=720&height=40&lines=%3E+Hey+there!+I'm+Parikshit+Shah+%F0%9F%91%8B;%3E+B.Tech+CSE+(AI%2FML)+%40+Techno+India+University;%3E+Aspiring+Full+Stack+Developer+%F0%9F%9A%80;%3E+Building+solutions+for+real-world+problems+%F0%9F%92%A1;%3E+Ask+me+about+MERN%2C+AI%2FML+%26+DSA+%F0%9F%A7%A0" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=PARIKSHIT-Shah&color=6ee7b7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/PARIKSHIT-Shah)
-[![GitHub followers](https://img.shields.io/github/followers/PARIKSHIT-Shah?label=FOLLOWERS&style=for-the-badge&color=6ee7b7)](https://github.com/PARIKSHIT-Shah)
+[![Profile Views](https://komarev.com/ghpvc/?username=PARIKSHIT-Shah&color=00f0ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/PARIKSHIT-Shah)
+[![Followers](https://img.shields.io/github/followers/PARIKSHIT-Shah?label=FOLLOWERS&style=for-the-badge&color=a855f7)](https://github.com/PARIKSHIT-Shah)
 ![Open to Work](https://img.shields.io/badge/OPEN%20TO%20OPPORTUNITIES-✓-22c55e?style=for-the-badge)
 ![Location](https://img.shields.io/badge/📍-KOLKATA,%20INDIA-3b82f6?style=for-the-badge)
 
 <br/>
 
-<!-- SNAKE FRAME -->
+[![About](https://img.shields.io/badge/👤_ABOUT-0d1117?style=flat-square&labelColor=0d1117&color=00f0ff)](#-about-me)
+[![Stack](https://img.shields.io/badge/🛠️_STACK-0d1117?style=flat-square&labelColor=0d1117&color=6366f1)](#%EF%B8%8F-tech-arsenal)
+[![Projects](https://img.shields.io/badge/🚀_PROJECTS-0d1117?style=flat-square&labelColor=0d1117&color=a855f7)](#-featured-projects)
+[![Journey](https://img.shields.io/badge/🎓_JOURNEY-0d1117?style=flat-square&labelColor=0d1117&color=00f0ff)](#-journey)
+[![Stats](https://img.shields.io/badge/📊_STATS-0d1117?style=flat-square&labelColor=0d1117&color=6366f1)](#-github-stats)
+[![Contact](https://img.shields.io/badge/📡_CONTACT-0d1117?style=flat-square&labelColor=0d1117&color=a855f7)](#-connect-with-me)
+
+</div>
+
+<br/>
+
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:6366f1,100:a855f7&height=4" width="100%"/>
 
 <picture>
@@ -30,75 +42,88 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
-
 ## 👨‍💻 About Me
 
-> *"A hardworker who loves solving problems, learning new things, and building projects that actually matter."*
+```bash
+┌──(parikshit㉿kolkata)-[~]
+└─$ whoami
+  Parikshit Shah — B.Tech CSE (AI/ML), Final Year @ Techno India University
 
-I'm a **4th Year B.Tech CSE (AI/ML) student** at Techno India University with a passion for building full-stack applications and AI/ML models that solve real-world problems. I believe in continuous learning — whether it's sharpening my DSA skills, exploring new frameworks, or contributing to meaningful projects...
+┌──(parikshit㉿kolkata)-[~]
+└─$ cat mission.txt
+  "A hardworker who loves solving problems, learning new things,
+   and building projects that actually matter."
+
+┌──(parikshit㉿kolkata)-[~]
+└─$ cat fun_fact.txt
+  I solve bugs the same way I solve the problems in life —
+  patience, persistence, and too much coffee ☕
+```
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 Player Card
 
 ```yaml
 Parikshit Shah:
-  role: "B.Tech CSE (AI/ML) Student"
-  university: "Techno India University"
-  semester: 7
-  currently_learning: ["Angular", "Next.js", "Vue.js", "LLMs", "RAG"]
-  currently_strengthening: ["DSA", "System Design", "Full Stack Dev"]
-  looking_for: "A company to build meaningful, scalable software"
-  fun_fact: "I solve bugs the same way I solve the problems in life — patience, persistence, and too much coffee ☕"
+  class: "AI/ML + Full Stack Developer"
+  guild: "Techno India University"
+  level: "4th Year · Semester 7"
+  pronouns: "He / Him"
+  base: "Kolkata, India 🇮🇳"
+  status: "Open to opportunities ✅"
+  looking_for: "A company to build meaningful,
+                scalable software"
 ```
 
-- 📄 View my experience: **[Resume](https://drive.google.com/file/d/1rq6BfD9TkR9UnliaMUDfbsbZTPhwS7JW/view?usp=drivesdk)**
-- 📧 Reach me at: **kingisone1212@gmail.com**
-- 😄 Pronouns: **He / Him**
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Quest Log
+
+| Quest | Status |
+|---|---|
+| 📖 **Learning** | Angular · Next.js · Vue.js · LLMs · RAG |
+| 💪 **Strengthening** | DSA · System Design · Full Stack Dev |
+| 🏁 **Main Quest** | Product-based company role |
+| 📄 **Resume** | [View my experience →](https://drive.google.com/file/d/1rq6BfD9TkR9UnliaMUDfbsbZTPhwS7JW/view?usp=drivesdk) |
+| 📧 **Email** | kingisone1212@gmail.com |
+
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
-## 🎮 Guess the Output
+## 🛠️ Tech Arsenal
 
-<details>
-<summary><b>Click to reveal a quick JS trivia round — no peeking before you guess! 👀</b></summary>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,c,cpp,python,js,ts,html,css,react,nextjs,vue,angular,nodejs,express,django,mongodb,mysql,aws,git,github,vercel,linux&perline=11" />
+
+</div>
+
 <br/>
 
-**What does this print?**
+### ⚔️ Skill Levels
 
-```javascript
-console.log([1, 2, 3] + [4, 5, 6]);
-console.log(typeof NaN);
-console.log(0.1 + 0.2 === 0.3);
-```
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-▰▰▰▰▱-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-▰▰▰▰▱-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-▰▰▰▰▱-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-▰▰▰▰▱-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-▰▰▰▰▱-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-▰▰▰▰▱-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-▰▰▰▰▱-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-▰▰▰▱▱-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
+
+</div>
 
 <details>
-<summary>Reveal the answer</summary>
-
-```
-1,2,34,5,6
-number
-false
-```
-
-If you got all three right first try, we should probably be talking about a job. 😄
-
-</details>
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
-
-## 🎓 Education
-
-| Degree | Institution | Year | Status |
-|--------|------------|------|--------|
-| 🎓 B.Tech — Computer Science & Engineering (AI/ML) | Techno India University, Kolkata | 2023 – 2027 | 4th Year, 7th Sem |
-| 📚 Higher Secondary (Class XII) | Bishop George Mission School | 2021 – 2023 | Completed |
-| 📚 Secondary School (Class X) | ST Augustine Day School | till 2021 | Completed |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
-
-## 🛠️ Tech Stack & Skills
-
-<details open>
-<summary><b>💻 Programming Languages</b></summary>
+<summary><b>💻 Languages</b></summary>
 <br/>
 
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -106,10 +131,11 @@ If you got all three right first try, we should probably be talking about a job.
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
 </details>
 
-<details open>
+<details>
 <summary><b>🌐 Web Development</b></summary>
 <br/>
 
@@ -119,11 +145,10 @@ If you got all three right first try, we should probably be talking about a job.
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
 ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 
 </details>
 
-<details open>
+<details>
 <summary><b>⚙️ Backend & Databases</b></summary>
 <br/>
 
@@ -133,10 +158,11 @@ If you got all three right first try, we should probably be talking about a job.
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socketdotio&logoColor=white)
 
 </details>
 
-<details open>
+<details>
 <summary><b>☁️ Cloud & Tools</b></summary>
 <br/>
 
@@ -149,7 +175,7 @@ If you got all three right first try, we should probably be talking about a job.
 
 </details>
 
-<details open>
+<details>
 <summary><b>🧠 Core Concepts</b></summary>
 <br/>
 
@@ -157,20 +183,47 @@ If you got all three right first try, we should probably be talking about a job.
 ![REST APIs](https://img.shields.io/badge/REST-APIs-0ea5e9?style=for-the-badge)
 ![OOP](https://img.shields.io/badge/OOP-Concepts-f59e0b?style=for-the-badge)
 ![AI/ML](https://img.shields.io/badge/AI%2FML-Fundamentals-22c55e?style=for-the-badge)
+![RAG](https://img.shields.io/badge/LLMs-RAG-a855f7?style=for-the-badge)
+![Security](https://img.shields.io/badge/Network-Security-ff3b5c?style=for-the-badge)
 
 </details>
 
-<br/>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,c,cpp,python,js,html,css,react,nextjs,vue,angular,ts,nodejs,express,django,mongodb,mysql,aws,git,github,vercel,linux" />
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+### 🛡️ NIDS — NetGuard Pro
+
+*Real-time Network Intrusion Detection System with a live threat dashboard, packet feed, severity analytics and alert management.*
+
+![React](https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![Node](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat-square&logo=socketdotio&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-00f0ff?style=for-the-badge&logo=vercel&logoColor=black)](https://nids-pr-oject.vercel.app)
+[![API](https://img.shields.io/badge/API-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://nids-project-1-imdx.onrender.com)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+### 🤖 Chat with your Codebase
+
+*A RAG-powered MERN app that lets you ask plain-language questions about any codebase — built with local embeddings, MongoDB vector search, and Groq's Llama 3.3.*
+
+![React](https://img.shields.io/badge/MERN-20232a?style=flat-square&logo=react&logoColor=61DAFB)
+![MongoDB](https://img.shields.io/badge/Vector_Search-4ea94b?style=flat-square&logo=mongodb&logoColor=white)
+![Groq](https://img.shields.io/badge/Llama_3.3-a855f7?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/▶_LIVE_DEMO-a855f7?style=for-the-badge&logo=vercel&logoColor=white)](https://chat-with-your-codebase-fz2b.vercel.app/)
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
@@ -178,23 +231,39 @@ If you got all three right first try, we should probably be talking about a job.
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=PARIKSHIT-Shah&repo=Chat-with-your-codebase&theme=tokyonight&border_radius=12&border_color=00f0ff" alt="Chat with your codebase repo card" />
 </a>
 
-*A RAG-powered MERN app that lets you ask plain-language questions about any codebase — built with local embeddings, MongoDB vector search, and Groq's Llama 3.3.*
-
-[![Live-Demo](https://img.shields.io/badge/Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://chat-with-your-codebase-fz2b.vercel.app/)
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
-## 🏆 Achievements & Certifications
+## 🎓 Journey
 
-| | Achievement |
-|---|-------------|
-| ☁️ | **AWS Virtual Internship** — Amazon Web Services |
-| 💼 | **Deloitte Virtual Internship** — Deloitte Australia (via Forage) |
-| 🤖 | **Techno Billion AI Internship** |
-| 🎯 | **Forage Internship Program** |
-| 🏅 | **Hackathon Participant** — 2024 |
+```mermaid
+timeline
+    title Parikshit's Timeline
+    2021 : Completed Class X — ST Augustine Day School
+    2021-2023 : Higher Secondary — Bishop George Mission School
+    2023 : Started B.Tech CSE (AI/ML) — Techno India University
+    2024 : Hackathon Participant
+    2025 : AWS, Deloitte, Techno Billion AI and Forage Internships
+    2026 : Final Year — Semester 7 — Building NIDS and RAG projects
+    2027 : Graduation and the next big role
+```
+
+| Degree | Institution | Year | Status |
+|--------|------------|------|--------|
+| 🎓 B.Tech — Computer Science & Engineering (AI/ML) | Techno India University, Kolkata | 2023 – 2027 | 4th Year, 7th Sem |
+| 📚 Higher Secondary (Class XII) | Bishop George Mission School | 2021 – 2023 | Completed |
+| 📚 Secondary School (Class X) | ST Augustine Day School | till 2021 | Completed |
+
+## 🏆 Achievements Unlocked
+
+| | Achievement | Issuer |
+|---|---|---|
+| ☁️ | **AWS Virtual Internship** | Amazon Web Services |
+| 💼 | **Deloitte Virtual Internship** | Deloitte Australia (via Forage) |
+| 🤖 | **Techno Billion AI Internship** | Techno Billion AI |
+| 🎯 | **Forage Internship Program** | Forage |
+| 🏅 | **Hackathon Participant** | 2024 |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
@@ -213,17 +282,13 @@ If you got all three right first try, we should probably be talking about a job.
 
 <img src="https://github-activity-graph-silk.vercel.app/graph?username=PARIKSHIT-Shah&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
 
-</div>
+<br/>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
+### 🏆 Trophy Cabinet
 
 ![](https://github-trophies.vercel.app/?username=PARIKSHIT-Shah&theme=dark&no-frame=false&no-bg=true&margin-w=4)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## ⏱️ Weekly Coding Activity
 
@@ -240,6 +305,34 @@ No activity tracked
 Solving problems daily and auto-syncing to GitHub via [LeetHub](https://github.com/PARIKSHIT-Shah/leetcode-solutions).
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
+
+## 🎮 Mini Game: Guess the Output
+
+<details>
+<summary><b>🕹️ Click to start a quick JS trivia round — no peeking before you guess! 👀</b></summary>
+<br/>
+
+**What does this print?**
+
+```javascript
+console.log([1, 2, 3] + [4, 5, 6]);
+console.log(typeof NaN);
+console.log(0.1 + 0.2 === 0.3);
+```
+
+<details>
+<summary>🔓 Reveal the answer</summary>
+
+```
+1,2,34,5,6
+number
+false
+```
+
+If you got all three right first try, we should probably be talking about a job. 😄
+
+</details>
+</details>
 
 ## 💬 Random Dev Wisdom
 
@@ -277,10 +370,12 @@ Solving problems daily and auto-syncing to GitHub via [LeetHub](https://github.c
 
 <br/>
 
-**"Keep building. Keep learning. Keep shipping."** 🚀
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=A855F7&center=true&vCenter=true&width=620&lines=Keep+building.;Keep+learning.;Keep+shipping.+%F0%9F%9A%80" alt="Footer typing" />
+</a>
 
 *Thanks for visiting my profile! Feel free to explore my repos and reach out — let's build something great together.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:6366f1,100:a855f7&height=120&section=footer" width="100%"/>
 
 </div>
