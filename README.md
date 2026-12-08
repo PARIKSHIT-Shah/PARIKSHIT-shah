@@ -13,32 +13,37 @@
 ![Open to Work](https://img.shields.io/badge/OPEN%20TO%20OPPORTUNITIES-✓-22c55e?style=for-the-badge)
 ![Location](https://img.shields.io/badge/📍-KOLKATA,%20INDIA-3b82f6?style=for-the-badge)
 
-</div>
-
 <br/>
+
+<!-- SNAKE FRAME -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:6366f1,100:a855f7&height=4" width="100%"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PARIKSHIT-Shah/PARIKSHIT-shah/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PARIKSHIT-Shah/PARIKSHIT-shah/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/PARIKSHIT-Shah/PARIKSHIT-shah/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/PARIKSHIT-Shah/PARIKSHIT-shah/output/github-contribution-grid-snake-dark.svg" width="96%">
 </picture>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f7,50:6366f1,100:00f0ff&height=4" width="100%"/>
+
+</div>
 
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 👨‍💻 About Me
 
 > *"A hardworker who loves solving problems, learning new things, and building projects that actually matter."*
 
-I'm a **4rd Year B.Tech CSE (AI/ML) student** at Techno India University with a passion for building full-stack applications and AI/ML models that solve real-world problems. I believe in continuous learning — whether it's sharpening my DSA skills, exploring new frameworks, or contributing to meaningful projects...
+I'm a **4th Year B.Tech CSE (AI/ML) student** at Techno India University with a passion for building full-stack applications and AI/ML models that solve real-world problems. I believe in continuous learning — whether it's sharpening my DSA skills, exploring new frameworks, or contributing to meaningful projects...
 
 ```yaml
-Parikshit Shah :
+Parikshit Shah:
   role: "B.Tech CSE (AI/ML) Student"
   university: "Techno India University"
   semester: 7
-  currently_learning: ["Angular", "Next.js", "Vue.js", "llms" "Rag"]
+  currently_learning: ["Angular", "Next.js", "Vue.js", "LLMs", "RAG"]
   currently_strengthening: ["DSA", "System Design", "Full Stack Dev"]
   looking_for: "A company to build meaningful, scalable software"
   fun_fact: "I solve bugs the same way I solve the problems in life — patience, persistence, and too much coffee ☕"
@@ -48,7 +53,7 @@ Parikshit Shah :
 - 📧 Reach me at: **kingisone1212@gmail.com**
 - 😄 Pronouns: **He / Him**
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 🎮 Guess the Output
 
@@ -63,11 +68,14 @@ console.log([1, 2, 3] + [4, 5, 6]);
 console.log(typeof NaN);
 console.log(0.1 + 0.2 === 0.3);
 ```
+
 <details>
 <summary>Reveal the answer</summary>
 
 ```
-
+1,2,34,5,6
+number
+false
 ```
 
 If you got all three right first try, we should probably be talking about a job. 😄
@@ -75,7 +83,7 @@ If you got all three right first try, we should probably be talking about a job.
 </details>
 </details>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 🎓 Education
 
@@ -85,7 +93,7 @@ If you got all three right first try, we should probably be talking about a job.
 | 📚 Higher Secondary (Class XII) | Bishop George Mission School | 2021 – 2023 | Completed |
 | 📚 Secondary School (Class X) | ST Augustine Day School | till 2021 | Completed |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 🛠️ Tech Stack & Skills
 
@@ -105,7 +113,6 @@ If you got all three right first try, we should probably be talking about a job.
 <summary><b>🌐 Web Development</b></summary>
 <br/>
 
-
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -117,7 +124,7 @@ If you got all three right first try, we should probably be talking about a job.
 </details>
 
 <details open>
-<summary><b>⚙️ Backend & Databases.</b></summary>
+<summary><b>⚙️ Backend & Databases</b></summary>
 <br/>
 
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
@@ -154,19 +161,21 @@ If you got all three right first try, we should probably be talking about a job.
 </details>
 
 <br/>
+
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=java,c,cpp,python,js,html,css,react,nextjs,vue,angular,ts,nodejs,express,django,mongodb,mysql,aws,git,github,vercel,linux" />
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 🚀 Featured Project
 
 <div align="center">
 
 <a href="https://chat-with-your-codebase-fz2b-8yoybc5kl-parikshit-shahs-projects.vercel.app/">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PARIKSHIT-Shah&repo=Chat-with-your-codebase&theme=tokyonight&hide_border=true" alt="Chat with your codebase repo card" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=PARIKSHIT-Shah&repo=Chat-with-your-codebase&theme=tokyonight&border_radius=12&border_color=00f0ff" alt="Chat with your codebase repo card" />
 </a>
 
 *A RAG-powered MERN app that lets you ask plain-language questions about any codebase — built with local embeddings, MongoDB vector search, and Groq's Llama 3.3.*
@@ -175,7 +184,7 @@ If you got all three right first try, we should probably be talking about a job.
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 🏆 Achievements & Certifications
 
@@ -187,33 +196,36 @@ If you got all three right first try, we should probably be talking about a job.
 | 🎯 | **Forage Internship Program** |
 | 🏅 | **Hackathon Participant** — 2024 |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats-v5r7.vercel.app/api?username=PARIKSHIT-Shah&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats-v5r7.vercel.app/api/top-langs/?username=PARIKSHIT-Shah&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+<img src="https://github-readme-stats-v5r7.vercel.app/api?username=PARIKSHIT-Shah&show_icons=true&theme=tokyonight&border_radius=12&border_color=00f0ff" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats-v5r7.vercel.app/api/top-langs/?username=PARIKSHIT-Shah&layout=compact&theme=tokyonight&border_radius=12&border_color=a855f7" alt="Top Languages" height="165"/>
 
 <br/>
 
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=PARIKSHIT-Shah&theme=transparent&border_radius=4.8)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=PARIKSHIT-Shah&theme=transparent&border_radius=12)](https://git.io/streak-stats)
 
 <br/>
 
 <img src="https://github-activity-graph-silk.vercel.app/graph?username=PARIKSHIT-Shah&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
 
-<br/>
 </div>
 
 ## 🏆 GitHub Trophies
+
+<div align="center">
+
 ![](https://github-trophies.vercel.app/?username=PARIKSHIT-Shah&theme=dark&no-frame=false&no-bg=true&margin-w=4)
----
-<br/>
+
 </div>
-## ⏱️ Weekly Coding Activity 
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
+
+## ⏱️ Weekly Coding Activity
 
 <!--START_SECTION:waka-->
 
@@ -222,14 +234,13 @@ No activity tracked
 ```
 
 <!--END_SECTION:waka-->
-</div>
-<br/>
 
 ## 💻 LeetCode Progress
 
 Solving problems daily and auto-syncing to GitHub via [LeetHub](https://github.com/PARIKSHIT-Shah/leetcode-solutions).
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
+
 ## 💬 Random Dev Wisdom
 
 <div align="center">
@@ -238,20 +249,19 @@ Solving problems daily and auto-syncing to GitHub via [LeetHub](https://github.c
 
 </div>
 
----
-
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Building a RAG-Powered Chatbot That Lets You Talk to Your Codebase](https://dev.to/parikshitshah/building-a-rag-powered-chatbot-that-lets-you-talk-to-your-codebase-4jf0)
 <!-- BLOG-POST-LIST:END -->
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
+
 ## 🎯 Career Objective
 
-> To secure a meaningful role at a **product-based company** where I can utilise my skills, knowledge, and dedication to build scalable solutions that solve real-world problems — and grow continuously as a developer alongside a talented and driven team..
+> To secure a meaningful role at a **product-based company** where I can utilise my skills, knowledge, and dedication to build scalable solutions that solve real-world problems — and grow continuously as a developer alongside a talented and driven team.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,100:a855f7&height=2" width="100%"/>
 
 ## 🌐 Connect With Me
 
@@ -265,9 +275,7 @@ Solving problems daily and auto-syncing to GitHub via [LeetHub](https://github.c
 
 📞 **+91 6291063170** &nbsp;|&nbsp; 📍 **Kolkata, India**
 
-</div>
-
-<div align="center">
+<br/>
 
 **"Keep building. Keep learning. Keep shipping."** 🚀
 
