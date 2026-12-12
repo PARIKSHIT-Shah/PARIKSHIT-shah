@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00F0FF&center=true&vCenter=true&width=720&height=40&lines=%3E+Hey+there!+I'm+Parikshit+Shah+%F0%9F%91%8B;%3E+B.Tech+CSE+(AI%2FML)+%40+Techno+India+University;%3E+Aspiring+Full+Stack+Developer+%F0%9F%9A%80;%3E+Building+solutions+for+real-world+problems+%F0%9F%92%A1;%3E+Ask+me+about+MERN%2C+AI%2FML+%26+DSA+%F0%9F%A7%A0" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f0ff,50:6366f1,100:a855f7&height=260&section=header&text=PARIKSHIT%20SHAH&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9A%A1%20AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Problem%20Solver%20%E2%9A%A1&descAlignY=60&descSize=17" width="100%"/>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
