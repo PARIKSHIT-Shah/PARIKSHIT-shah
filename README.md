@@ -68,12 +68,12 @@
 
 ```yaml
 Parikshit Shah:
-  class: "AI/ML + Full Stack Developer"
+  class: "B.Tech CSE-AI/ML Student + Full Stack Developer + Backend developer "
   guild: "Techno India University"
   level: "4th Year · Semester 7"
   pronouns: "He / Him"
   base: "Kolkata, India 🇮🇳"
-  status: "Open to opportunities ✅"
+  status: "Open for intership opportunities✅"
   looking_for: "A company to build meaningful,
                 scalable software"
 ```
