@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f0ff,50:6366f1,100:a855f7&height=260&section=header&text=PARIKSHIT%20SHAH&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9A%A1%20AI%2FML%20Engineer%20%C2%B7%20Full%20Stack%20Developer%20%C2%B7%20Problem%20Solver%20%E2%9A%A1&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:00f0ff,50:6366f1,100:a855f7&height=260&section=header&text=PARIKSHIT%20SHAH&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9A%A1%20AI%2FML%20Engineer%20%C2%B7%20Frontend%20%26%20Backend%20Developer%20with%20AI%20%C2%B7%20Problem%20Solver%20%E2%9A%A1&descAlignY=60&descSize=17" width="100%"/>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
